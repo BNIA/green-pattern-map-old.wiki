@@ -133,6 +133,8 @@ sudo apt-get install fish
 
 In ubuntu 14.04...
 
+Run this in a terminal. Ignore the errors after make check.
+
 ```
 sudo apt-get install flex bison libtool
 cd ~/Downloads
@@ -140,7 +142,6 @@ git clone https://github.com/stedolan/jq.git
 cd jq
 autoreconf -i
 make check
-# ignore errors
 sudo make install
 ```
 
