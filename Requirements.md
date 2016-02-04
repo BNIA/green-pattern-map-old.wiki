@@ -9,11 +9,13 @@ If you have any trouble, you can also consult my [notes](https://github.com/apat
 
 It'd make things a lot easier if you had Ubuntu 14.04.
 
-Here's a [guide](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows) on installing it on a thumbdrive.
+Here's a
+ [guide](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows)
+ on installing it on a thumbdrive.
 
 I have not yet tested getting everything setup on anything but Ubuntu 14.04.
 
-Try at your own risk. 
+Try at your own risk.
 
 ## Nodejs and Npm
 
@@ -130,27 +132,16 @@ sudo apt-get update
 sudo apt-get install fish
 ```
 
-### jq
-
-In ubuntu 14.04...
-
-Run this in a terminal. Ignore the errors after make check.
+### Gulp
 
 ```
-sudo apt-get install flex bison libtool
-cd ~/Downloads
-git clone https://github.com/stedolan/jq.git
-cd jq
-autoreconf -i
-make check
-sudo make install
+sudo npm install -g gulp
 ```
 
 ### Others
 
-Git and unzip may already be on your distribution. If not:
+Git may already be on your distribution. If not:
 
 ```
 sudo apt-get install git
-sudo apt-get install unzip
 ```
