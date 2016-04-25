@@ -16,6 +16,7 @@ Here are a few tutorials on nodejs:
 - http://victorsavkin.com/post/110170125256/change-detection-in-angular-2
 - http://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html
 - http://juristr.com/blog/2016/04/angular2-change-detection/
+- http://victorsavkin.com/post/133936129316/angular-immutability-and-encapsulation
 
 ## Jade
 
