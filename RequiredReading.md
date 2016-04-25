@@ -11,15 +11,15 @@ Here are a few tutorials on nodejs:
 
 ## AngularJS
 
-- https://docs.angularjs.org/tutorial
+- https://angular.io/docs/ts/latest/quickstart.html
+- https://angular.io/docs/ts/latest/tutorial/
+- http://victorsavkin.com/post/110170125256/change-detection-in-angular-2
+- http://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html
+- http://juristr.com/blog/2016/04/angular2-change-detection/
 
 ## Jade
 
 - http://learnjade.com/
-
-## LESS
-
-- https://scotch.io/tutorials/getting-started-with-less
 
 ## Miscellaneous
 
