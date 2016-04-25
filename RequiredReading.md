@@ -19,6 +19,7 @@ Here are a few tutorials on nodejs:
 - http://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html
 - http://juristr.com/blog/2016/04/angular2-change-detection/
 - http://victorsavkin.com/post/133936129316/angular-immutability-and-encapsulation
+- http://www.jvandemo.com/how-to-build-minesweeper-using-angular-2-and-immutable-js/
 
 ## Jade
 
