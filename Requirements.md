@@ -9,14 +9,6 @@ If you have any trouble, you can also consult my [notes](https://github.com/apat
 
 It'd make things a lot easier if you had Ubuntu 14.04.
 
-Here's a
- [guide](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows)
- on installing it on a thumbdrive.
-
-I have not yet tested getting everything setup on anything but Ubuntu 14.04.
-
-Try at your own risk.
-
 ## Nodejs and Npm
 
 In order to get Nodejs 5.5.0 you have to do a non-typical install.
@@ -86,13 +78,6 @@ psql
 
 Exit psql with `\q`.
 
-I created another db for a project I'm hosting. I made my user the owner,
- and user to connect as. Make sure encoding is UTF8.
-
-```
-createdb green-pattern-map -O <user> -U <user> -E utf8
-```
-
 Now make sure that postgres starts on reboot:
 
 ```
@@ -114,22 +99,6 @@ login to psql and enter the following:
 
 ```sql
 CREATE EXTENSION postgis;
-```
-
-login to each db and do this.
-
-### Fish Shell
-
-I used fish shell because the scripts were quick for me to write.
-
-I'll probably rewrite the scripts to be 100% node later.
-
-To install in ubuntu 14.04:
-
-```
-sudo apt-add-repository ppa:fish-shell/release-2
-sudo apt-get update
-sudo apt-get install fish
 ```
 
 ### Gulp
