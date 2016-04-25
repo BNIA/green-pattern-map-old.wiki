@@ -22,6 +22,10 @@ Here are a few tutorials on nodejs:
 
 - http://learnjade.com/
 
+## Material Design Lite
+
+- http://stackoverflow.com/questions/34421919/integrating-material-design-lite-with-angular2
+
 ## Miscellaneous
 
 ### Promises
